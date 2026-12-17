@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [apple](https://github.com/apple) project's [password-manager-resources](https://github.com/apple/password-manager-resources). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # Password Manager Resources
 
 ## Welcome!
